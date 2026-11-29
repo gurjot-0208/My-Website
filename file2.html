@@ -1,0 +1,1170 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>EcoFuture | Save Earth, Save Tomorrow</title>
+
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Playfair+Display:wght@600;700;800&display=swap" rel="stylesheet">
+
+<style>
+:root {
+ --green:#174c38;
+ --dark:#102e24;
+ --lime:#b9e78c;
+ --light:#f5f8ef;
+ --orange:#e7a45b;
+ --muted:#718174;
+}
+
+* {margin:0;padding:0;box-sizing:border-box;scroll-behavior:smooth;}
+
+body {
+ font-family:'DM Sans',sans-serif;
+ background:var(--light);
+ color:var(--dark);
+ overflow-x:hidden;
+}
+
+a {text-decoration:none;color:inherit;}
+button {font-family:inherit;}
+
+/* NAVBAR */
+
+nav {
+ position:fixed;
+ top:0;
+ width:100%;
+ padding:18px 7%;
+ display:flex;
+ justify-content:space-between;
+ align-items:center;
+ z-index:1000;
+ background:#102e24eF;
+ backdrop-filter:blur(15px);
+}
+
+.logo {
+ font-size:25px;
+ font-weight:800;
+ color:white;
+ letter-spacing:-1px;
+}
+
+.logo span {color:var(--lime);}
+
+.nav-links {
+ display:flex;
+ gap:27px;
+ list-style:none;
+}
+
+.nav-links a {
+ color:#e4eee5;
+ font-size:13px;
+ transition:.3s;
+}
+
+.nav-links a:hover {color:var(--lime);}
+
+.nav-btn {
+ background:var(--lime);
+ color:var(--dark);
+ padding:11px 20px;
+ border-radius:30px;
+ font-size:13px;
+ font-weight:700;
+}
+
+.menu-btn {
+ display:none;
+ color:white;
+ background:none;
+ border:0;
+ font-size:25px;
+ cursor:pointer;
+}
+
+/* HERO */
+
+.hero {
+ min-height:100vh;
+ display:flex;
+ align-items:center;
+ padding:140px 9% 80px;
+ position:relative;
+ background:
+ linear-gradient(90deg,#071e17eF 5%,#102e2480 60%,#102e2440),
+ url('https://images.unsplash.com/photo-1441974231531-c6227db76b6e?w=2000');
+ background-size:cover;
+ background-position:center;
+ color:white;
+}
+
+.hero-content {max-width:760px;animation:fadeUp 1s ease;}
+
+.eyebrow {
+ display:inline-flex;
+ align-items:center;
+ gap:9px;
+ border:1px solid #ffffff50;
+ background:#ffffff16;
+ padding:10px 18px;
+ border-radius:40px;
+ font-size:12px;
+ letter-spacing:2px;
+ margin-bottom:30px;
+}
+
+.dot {
+ width:8px;height:8px;
+ background:var(--lime);
+ border-radius:50%;
+ box-shadow:0 0 12px var(--lime);
+}
+
+.hero h1 {
+ font-family:'Playfair Display',serif;
+ font-size:clamp(48px,7vw,88px);
+ line-height:1.08;
+ margin-bottom:25px;
+}
+
+.hero h1 span {color:var(--lime);}
+
+.hero p {
+ max-width:570px;
+ line-height:1.9;
+ color:#e1eae3;
+ font-size:16px;
+ margin-bottom:35px;
+}
+
+.buttons {display:flex;gap:15px;flex-wrap:wrap;}
+
+.btn {
+ padding:15px 26px;
+ border-radius:40px;
+ display:inline-block;
+ font-size:14px;
+ font-weight:700;
+ transition:.3s;
+}
+
+.btn-primary {background:var(--lime);color:var(--dark);}
+.btn-outline {border:1px solid #ffffff80;color:white;}
+.btn:hover {transform:translateY(-5px);box-shadow:0 10px 25px #0003;}
+
+.scroll-note {
+ position:absolute;
+ bottom:30px;
+ left:9%;
+ color:#ffffffa0;
+ font-size:11px;
+ letter-spacing:3px;
+}
+
+/* GENERAL */
+
+section {padding:100px 9%;}
+
+.section-heading {
+ text-align:center;
+ margin-bottom:55px;
+}
+
+.section-heading small {
+ color:#61966d;
+ letter-spacing:3px;
+ font-size:11px;
+ font-weight:800;
+}
+
+.section-heading h2 {
+ font-family:'Playfair Display',serif;
+ font-size:clamp(30px,4vw,48px);
+ margin:13px 0;
+}
+
+.section-heading p {
+ color:var(--muted);
+ line-height:1.8;
+ max-width:650px;
+ margin:auto;
+}
+
+/* INTRO */
+
+.intro {
+ display:grid;
+ grid-template-columns:1fr 1fr;
+ gap:65px;
+ align-items:center;
+}
+
+.intro-img {position:relative;}
+
+.intro-img img {
+ width:100%;
+ height:470px;
+ object-fit:cover;
+ border-radius:25px;
+}
+
+.floating-box {
+ position:absolute;
+ right:-20px;
+ bottom:25px;
+ background:white;
+ padding:22px;
+ border-radius:16px;
+ box-shadow:0 10px 35px #0002;
+ max-width:190px;
+}
+
+.floating-box strong {font-size:28px;color:#438e5a;}
+.floating-box p {font-size:12px;color:var(--muted);}
+
+.intro-text h2 {
+ font-family:'Playfair Display',serif;
+ font-size:43px;
+ margin-bottom:22px;
+}
+
+.intro-text p {
+ color:var(--muted);
+ line-height:2;
+ margin-bottom:20px;
+}
+
+/* STATS */
+
+.stats-section {background:var(--dark);color:white;}
+
+.stats-section .section-heading p {color:#bdcfc3;}
+
+.stats {
+ display:grid;
+ grid-template-columns:repeat(4,1fr);
+ gap:20px;
+}
+
+.stat {
+ text-align:center;
+ padding:30px 15px;
+ border-right:1px solid #ffffff20;
+}
+
+.stat h3 {
+ font-family:'Playfair Display',serif;
+ font-size:45px;
+ color:var(--lime);
+}
+
+.stat p {font-size:13px;color:#c4d3c9;line-height:1.6;}
+
+/* CAUSE CARDS */
+
+.cards {
+ display:grid;
+ grid-template-columns:repeat(3,1fr);
+ gap:25px;
+}
+
+.card {
+ background:white;
+ border-radius:20px;
+ overflow:hidden;
+ box-shadow:0 10px 35px #183d3210;
+ transition:.35s;
+}
+
+.card:hover {transform:translateY(-10px);box-shadow:0 18px 40px #183d3220;}
+
+.card img {
+ width:100%;
+ height:220px;
+ object-fit:cover;
+ transition:.5s;
+}
+
+.card:hover img {transform:scale(1.05);}
+
+.card-body {padding:25px;}
+
+.card-body small {
+ color:#62986b;
+ font-size:11px;
+ font-weight:800;
+ letter-spacing:2px;
+}
+
+.card-body h3 {margin:12px 0;font-size:21px;}
+.card-body p {font-size:13px;color:var(--muted);line-height:1.9;}
+
+/* IMPACT */
+
+.impact-section {background:#e7efe2;}
+
+.impact-grid {
+ display:grid;
+ grid-template-columns:repeat(3,1fr);
+ gap:20px;
+}
+
+.impact-card {
+ background:white;
+ padding:32px;
+ border-radius:18px;
+ border-bottom:4px solid #76a878;
+ transition:.3s;
+}
+
+.impact-card:hover {transform:translateY(-7px);}
+
+.impact-card .icon {font-size:36px;}
+.impact-card h3 {margin:17px 0 10px;}
+.impact-card p {color:var(--muted);font-size:13px;line-height:1.8;}
+
+/* SOLUTIONS */
+
+.solution-grid {
+ display:grid;
+ grid-template-columns:repeat(2,1fr);
+ gap:18px;
+}
+
+.solution {
+ display:flex;
+ gap:18px;
+ align-items:flex-start;
+ padding:25px;
+ background:white;
+ border-radius:16px;
+ box-shadow:0 5px 20px #00000008;
+}
+
+.solution-icon {
+ min-width:50px;height:50px;
+ background:#e6f1df;
+ display:grid;
+ place-items:center;
+ border-radius:14px;
+ font-size:25px;
+}
+
+.solution h3 {margin-bottom:8px;}
+.solution p {font-size:13px;color:var(--muted);line-height:1.8;}
+
+/* CALCULATOR */
+
+.calculator {
+ background:var(--dark);
+ color:white;
+}
+
+.calculator .section-heading p {color:#c4d3c9;}
+
+.calc-box {
+ max-width:750px;
+ margin:auto;
+ background:#ffffff0d;
+ border:1px solid #ffffff20;
+ padding:38px;
+ border-radius:25px;
+}
+
+.field {margin-bottom:24px;}
+
+.field label {
+ display:block;
+ margin-bottom:10px;
+ font-size:14px;
+ font-weight:600;
+}
+
+.field select {
+ width:100%;
+ padding:15px;
+ border-radius:10px;
+ border:1px solid #ffffff30;
+ background:#214637;
+ color:white;
+ outline:none;
+ font-family:inherit;
+}
+
+.calc-btn {
+ border:none;
+ padding:15px 28px;
+ background:var(--lime);
+ border-radius:30px;
+ color:var(--dark);
+ font-weight:800;
+ cursor:pointer;
+ transition:.3s;
+}
+
+.calc-btn:hover {transform:scale(1.04);}
+
+.calc-result {
+ margin-top:25px;
+ padding:22px;
+ background:#ffffff12;
+ border-radius:15px;
+ display:none;
+ line-height:1.8;
+}
+
+/* CHALLENGE */
+
+.challenge {
+ background:
+ linear-gradient(#102e24dd,#102e24dd),
+ url('https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?w=1600');
+ background-size:cover;
+ background-position:center;
+ color:white;
+ text-align:center;
+}
+
+.challenge h2 {
+ font-family:'Playfair Display',serif;
+ font-size:45px;
+ margin-bottom:15px;
+}
+
+.challenge p {color:#d5e6da;line-height:1.8;}
+
+.challenge-card {
+ max-width:550px;
+ margin:35px auto 0;
+ background:#ffffff15;
+ border:1px solid #ffffff35;
+ backdrop-filter:blur(10px);
+ padding:35px;
+ border-radius:22px;
+}
+
+.challenge-card h3 {font-size:23px;margin:15px 0;}
+.challenge-card button {
+ margin-top:20px;
+ padding:13px 25px;
+ background:var(--lime);
+ border:0;
+ border-radius:30px;
+ cursor:pointer;
+ font-weight:700;
+}
+
+/* QUIZ */
+
+.quiz-box {
+ max-width:700px;
+ margin:auto;
+ background:white;
+ padding:35px;
+ border-radius:22px;
+ box-shadow:0 10px 40px #00000010;
+}
+
+.quiz-box h3 {margin-bottom:22px;}
+
+.quiz-options button {
+ display:block;
+ width:100%;
+ text-align:left;
+ padding:15px;
+ margin:10px 0;
+ border:1px solid #dce7dc;
+ background:#f8faf5;
+ border-radius:12px;
+ cursor:pointer;
+ font-size:14px;
+ transition:.2s;
+}
+
+.quiz-options button:hover {background:#e6f2e3;}
+.quiz-options button:disabled {cursor:default;}
+.quiz-options button.correct {background:#d7f3d8;border-color:#54a66b;}
+.quiz-options button.wrong {background:#ffe2dd;border-color:#e57c6c;}
+
+.quiz-result {margin-top:20px;font-weight:700;line-height:1.7;}
+
+.next-btn {
+ margin-top:20px;
+ background:var(--green);
+ color:white;
+ padding:13px 25px;
+ border:0;
+ border-radius:30px;
+ cursor:pointer;
+ display:none;
+}
+
+/* JOIN */
+
+.join {
+ background:#e7efe2;
+ text-align:center;
+}
+
+.join h2 {
+ font-family:'Playfair Display',serif;
+ font-size:clamp(30px,5vw,48px);
+ margin-bottom:20px;
+}
+
+.join p {max-width:650px;margin:0 auto 30px;color:var(--muted);line-height:1.9;}
+
+/* FOOTER */
+
+footer {
+ background:#0b251c;
+ color:white;
+ padding:65px 9% 25px;
+}
+
+.footer-grid {
+ display:grid;
+ grid-template-columns:2fr 1fr 1fr;
+ gap:45px;
+ margin-bottom:45px;
+}
+
+footer h3 {font-size:24px;margin-bottom:18px;}
+footer p,footer a {color:#a9beb1;font-size:13px;line-height:2;}
+footer a:hover {color:var(--lime);}
+.footer-links {display:flex;flex-direction:column;}
+.copyright {border-top:1px solid #ffffff20;padding-top:22px;text-align:center;color:#92aa9b;font-size:12px;}
+
+/* BACK TO TOP */
+
+.top-btn {
+ position:fixed;
+ bottom:25px;
+ right:25px;
+ width:48px;
+ height:48px;
+ border:0;
+ border-radius:50%;
+ background:var(--lime);
+ color:var(--dark);
+ font-size:22px;
+ cursor:pointer;
+ display:none;
+ z-index:900;
+ box-shadow:0 5px 20px #0003;
+}
+
+/* ANIMATIONS */
+
+@keyframes fadeUp {
+ from {opacity:0;transform:translateY(35px);}
+ to {opacity:1;transform:translateY(0);}
+}
+
+.reveal {
+ opacity:0;
+ transform:translateY(35px);
+ transition:all .8s ease;
+}
+
+.reveal.visible {
+ opacity:1;
+ transform:translateY(0);
+}
+
+/* RESPONSIVE */
+
+@media(max-width:900px) {
+ .nav-links {
+  display:none;
+  position:absolute;
+  top:65px;
+  left:0;
+  width:100%;
+  padding:25px;
+  background:var(--dark);
+  flex-direction:column;
+ }
+ .nav-links.active {display:flex;}
+ .menu-btn {display:block;}
+ .nav-btn {display:none;}
+ .intro {grid-template-columns:1fr;}
+ .stats {grid-template-columns:repeat(2,1fr);}
+ .cards,.impact-grid {grid-template-columns:repeat(2,1fr);}
+}
+
+@media(max-width:600px) {
+ section {padding:70px 6%;}
+ .hero {padding:130px 7% 100px;}
+ .hero h1 {font-size:48px;}
+ .cards,.impact-grid,.solution-grid {grid-template-columns:1fr;}
+ .stats {grid-template-columns:1fr 1fr;}
+ .stat h3 {font-size:35px;}
+ .floating-box {right:5px;}
+ .footer-grid {grid-template-columns:1fr;}
+ .calc-box {padding:22px;}
+ .challenge h2 {font-size:33px;}
+}
+</style>
+</head>
+
+<body>
+
+<!-- NAVIGATION -->
+<nav>
+ <a class="logo" href="#home">Eco<span>Future.</span> 🌿</a>
+
+ <ul class="nav-links" id="navLinks">
+  <li><a href="#home">Home</a></li>
+  <li><a href="#about">About</a></li>
+  <li><a href="#causes">Causes</a></li>
+  <li><a href="#impact">Impact</a></li>
+  <li><a href="#solutions">Solutions</a></li>
+  <li><a href="#calculator">Calculator</a></li>
+  <li><a href="#quiz">Quiz</a></li>
+ </ul>
+
+ <a href="#join" class="nav-btn">Take Action ↗</a>
+ <button class="menu-btn" onclick="toggleMenu()">☰</button>
+</nav>
+
+<!-- HERO -->
+<header class="hero" id="home">
+ <div class="hero-content">
+  <div class="eyebrow"><span class="dot"></span> A MOVEMENT FOR A GREENER PLANET</div>
+
+  <h1>One Earth.<br>One Chance.<br><span>Our Future.</span></h1>
+
+  <p>
+   The planet is changing. The time to act is now.
+   Explore climate change, discover sustainable solutions
+   and become a voice for our environment.
+  </p>
+
+  <div class="buttons">
+   <a href="#about" class="btn btn-primary">Explore Our Planet →</a>
+   <a href="#solutions" class="btn btn-outline">Discover Solutions</a>
+  </div>
+ </div>
+ <div class="scroll-note">SCROLL TO EXPLORE ↓</div>
+</header>
+
+<!-- ABOUT -->
+<section id="about" class="reveal">
+ <div class="intro">
+  <div class="intro-img">
+   <img src="https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?w=1000" alt="Green mountain landscape">
+   <div class="floating-box">
+    <strong>1 Earth 🌍</strong>
+    <p>There is no Planet B. Protect what we have.</p>
+   </div>
+  </div>
+
+  <div class="intro-text">
+   <small>UNDERSTANDING OUR PLANET</small>
+   <h2>Climate Change Is Real. So Is Our Power To Act.</h2>
+
+   <p>
+    Climate change means long-term shifts in temperatures and weather patterns.
+    Although natural processes influence climate, human activities have become
+    the main driver of recent global warming.
+   </p>
+
+   <p>
+    Burning fossil fuels, deforestation and pollution are changing the
+    delicate balance of our atmosphere. Understanding the problem is the
+    first step towards protecting our future.
+   </p>
+
+   <a href="#causes" class="btn btn-primary">Learn More →</a>
+  </div>
+ </div>
+</section>
+
+<!-- STATS -->
+<section class="stats-section">
+ <div class="section-heading reveal">
+  <small>THE CLIMATE REALITY</small>
+  <h2>Our Planet Needs Attention</h2>
+  <p>Climate indicators help us understand why climate action matters.</p>
+ </div>
+
+ <div class="stats reveal">
+  <div class="stat">
+   <h3>1.1°C+</h3>
+   <p>Approximate warming above the 1850–1900 average in recent years.</p>
+  </div>
+  <div class="stat">
+   <h3>CO₂</h3>
+   <p>A key greenhouse gas from fossil fuel combustion.</p>
+  </div>
+  <div class="stat">
+   <h3>2050</h3>
+   <p>A target year for many net-zero climate commitments.</p>
+  </div>
+  <div class="stat">
+   <h3>1 PLANET</h3>
+   <p>Our shared home deserves protection.</p>
+  </div>
+ </div>
+</section>
+
+<!-- CAUSES -->
+<section id="causes">
+ <div class="section-heading reveal">
+  <small>THE ROOT OF THE PROBLEM</small>
+  <h2>What's Changing Our Climate?</h2>
+  <p>Human activities are increasing greenhouse gas emissions.</p>
+ </div>
+
+ <div class="cards">
+
+  <article class="card reveal">
+   <img src="https://images.unsplash.com/photo-1516937941344-00b4e0337589?w=800" alt="Industrial pollution">
+   <div class="card-body">
+    <small>01 / INDUSTRY</small>
+    <h3>Industrial Emissions</h3>
+    <p>Industrial processes and energy production release greenhouse gases into the atmosphere.</p>
+   </div>
+  </article>
+
+  <article class="card reveal">
+   <img src="https://images.unsplash.com/photo-1449965408869-eaa3f722e40d?w=800" alt="Road traffic">
+   <div class="card-body">
+    <small>02 / TRANSPORT</small>
+    <h3>Vehicle Pollution</h3>
+    <p>Petrol and diesel vehicles produce carbon dioxide and other air pollutants.</p>
+   </div>
+  </article>
+
+  <article class="card reveal">
+   <img src="https://images.unsplash.com/photo-1448375240586-882707db888b?w=800" alt="Forest">
+   <div class="card-body">
+    <small>03 / NATURE</small>
+    <h3>Deforestation</h3>
+    <p>Forest loss reduces carbon storage and damages natural ecosystems.</p>
+   </div>
+  </article>
+
+ </div>
+</section>
+
+<!-- IMPACT -->
+<section class="impact-section" id="impact">
+ <div class="section-heading reveal">
+  <small>THE CONSEQUENCES</small>
+  <h2>What Happens If We Ignore It?</h2>
+  <p>Climate change affects every living system on Earth.</p>
+ </div>
+
+ <div class="impact-grid">
+  <div class="impact-card reveal">
+   <div class="icon">🌡️</div>
+   <h3>Rising Heat</h3>
+   <p>Higher temperatures increase the risk of heatwaves and heat-related impacts.</p>
+  </div>
+
+  <div class="impact-card reveal">
+   <div class="icon">🌊</div>
+   <h3>Sea Level Rise</h3>
+   <p>Warming oceans and melting land ice contribute to rising sea levels.</p>
+  </div>
+
+  <div class="impact-card reveal">
+   <div class="icon">🌪️</div>
+   <h3>Extreme Weather</h3>
+   <p>Some extreme weather events become more frequent or intense as the climate changes.</p>
+  </div>
+
+  <div class="impact-card reveal">
+   <div class="icon">🐾</div>
+   <h3>Wildlife Loss</h3>
+   <p>Changing habitats put pressure on many animal and plant species.</p>
+  </div>
+
+  <div class="impact-card reveal">
+   <div class="icon">💧</div>
+   <h3>Water Stress</h3>
+   <p>Changes in rainfall and drought conditions affect water availability.</p>
+  </div>
+
+  <div class="impact-card reveal">
+   <div class="icon">🌾</div>
+   <h3>Food Security</h3>
+   <p>Changing weather conditions can affect crops and agricultural livelihoods.</p>
+  </div>
+ </div>
+</section>
+
+<!-- SOLUTIONS -->
+<section id="solutions">
+ <div class="section-heading reveal">
+  <small>BE PART OF THE CHANGE</small>
+  <h2>Small Steps. Big Impact.</h2>
+  <p>Start with simple sustainable habits in your everyday life.</p>
+ </div>
+
+ <div class="solution-grid">
+  <div class="solution reveal">
+   <div class="solution-icon">🌳</div>
+   <div><h3>Plant & Protect Trees</h3><p>Support local tree-planting activities and protect existing forests.</p></div>
+  </div>
+
+  <div class="solution reveal">
+   <div class="solution-icon">🚲</div>
+   <div><h3>Choose Greener Travel</h3><p>Walk, cycle, carpool or use public transportation when possible.</p></div>
+  </div>
+
+  <div class="solution reveal">
+   <div class="solution-icon">💡</div>
+   <div><h3>Save Energy</h3><p>Switch off unused electrical devices and use energy-efficient lighting.</p></div>
+  </div>
+
+  <div class="solution reveal">
+   <div class="solution-icon">♻️</div>
+   <div><h3>Reduce Waste</h3><p>Reuse items, recycle correctly and avoid unnecessary packaging.</p></div>
+  </div>
+
+  <div class="solution reveal">
+   <div class="solution-icon">💧</div>
+   <div><h3>Save Water</h3><p>Fix leaks and use water responsibly in daily activities.</p></div>
+  </div>
+
+  <div class="solution reveal">
+   <div class="solution-icon">🥗</div>
+   <div><h3>Make Conscious Choices</h3><p>Reduce food waste and choose sustainable products where possible.</p></div>
+  </div>
+ </div>
+</section>
+
+<!-- CARBON CALCULATOR -->
+<section class="calculator" id="calculator">
+ <div class="section-heading reveal">
+  <small>KNOW YOUR IMPACT</small>
+  <h2>Carbon Footprint Calculator</h2>
+  <p>Explore how your everyday travel, electricity and food choices influence your estimated environmental footprint.</p>
+ </div>
+
+ <div class="calc-box reveal">
+
+  <div class="field">
+   <label>🚗 How do you usually travel?</label>
+   <select id="travel">
+    <option value="1">Walking / Cycling / Public transport</option>
+    <option value="2">Two-wheeler</option>
+    <option value="3">Car</option>
+    <option value="4">Mostly private vehicle</option>
+   </select>
+  </div>
+
+  <div class="field">
+   <label>⚡ How often do you use electricity-intensive appliances?</label>
+   <select id="electricity">
+    <option value="1">Occasionally</option>
+    <option value="2">A few hours daily</option>
+    <option value="3">Many hours daily</option>
+   </select>
+  </div>
+
+  <div class="field">
+   <label>🍽️ How often do you waste food?</label>
+   <select id="food">
+    <option value="1">Rarely</option>
+    <option value="2">Sometimes</option>
+    <option value="3">Frequently</option>
+   </select>
+  </div>
+
+  <button class="calc-btn" onclick="calculateFootprint()">Calculate My Impact →</button>
+
+  <div class="calc-result" id="calcResult"></div>
+
+  <p style="font-size:11px;color:#a9beb1;margin-top:20px;">
+   Note: This is an educational lifestyle score, not a scientifically measured carbon footprint in kg of CO₂e.
+  </p>
+ </div>
+</section>
+
+<!-- DAILY CHALLENGE -->
+<section class="challenge" id="challenge">
+ <small style="letter-spacing:3px;color:var(--lime);">YOUR DAILY ECO MISSION</small>
+ <h2>One Day. One Green Action.</h2>
+ <p>Make sustainability a habit, not just a thought.</p>
+
+ <div class="challenge-card">
+  <div style="font-size:45px;">🌱</div>
+  <h3 id="challengeText">Carry a reusable water bottle today.</h3>
+  <p>Every small action contributes to a more sustainable lifestyle.</p>
+  <button onclick="newChallenge()">Give Me Another Challenge ↗</button>
+ </div>
+</section>
+
+<!-- QUIZ -->
+<section id="quiz">
+ <div class="section-heading reveal">
+  <small>LEARN & TEST YOURSELF</small>
+  <h2>Climate Awareness Quiz</h2>
+  <p>Challenge yourself and discover how much you know about our planet.</p>
+ </div>
+
+ <div class="quiz-box reveal">
+  <div id="questionNumber" style="color:#60986b;font-size:12px;font-weight:800;margin-bottom:12px;">QUESTION 1 OF 5</div>
+  <h3 id="question">Which gas is a major contributor to human-caused global warming?</h3>
+
+  <div class="quiz-options" id="options"></div>
+
+  <div class="quiz-result" id="quizResult"></div>
+  <button class="next-btn" id="nextBtn" onclick="nextQuestion()">Next Question →</button>
+ </div>
+</section>
+
+<!-- JOIN -->
+<section class="join" id="join">
+ <div class="reveal">
+  <small style="letter-spacing:3px;color:#61966d;font-weight:800;">THE FUTURE STARTS WITH US</small>
+  <h2>There Is No Planet B.</h2>
+  <p>
+   We don't need a handful of people doing sustainability perfectly.
+   We need millions of people making better choices every day.
+   Let's protect our home, together.
+  </p>
+  <a href="#solutions" class="btn btn-primary">Start Your Green Journey 🌿</a>
+ </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+ <div class="footer-grid">
+  <div>
+   <h3>Eco<span style="color:var(--lime)">Future.</span> 🌿</h3>
+   <p>Raising awareness. Inspiring action. Building a greener tomorrow.</p>
+  </div>
+
+  <div>
+   <h3>Explore</h3>
+   <div class="footer-links">
+    <a href="#about">About Climate Change</a>
+    <a href="#causes">Causes</a>
+    <a href="#impact">Impacts</a>
+    <a href="#solutions">Solutions</a>
+   </div>
+  </div>
+
+  <div>
+   <h3>Get Involved</h3>
+   <div class="footer-links">
+    <a href="#calculator">Carbon Calculator</a>
+    <a href="#challenge">Eco Challenge</a>
+    <a href="#quiz">Take The Quiz</a>
+   </div>
+  </div>
+ </div>
+
+ <div class="copyright">
+  © 2026 EcoFuture. Climate Awareness Project. Made with 💚 for our planet.
+ </div>
+</footer>
+
+<button class="top-btn" id="topBtn" onclick="window.scrollTo({top:0,behavior:'smooth'})">↑</button>
+
+<script>
+
+// MOBILE MENU
+function toggleMenu() {
+ document.getElementById("navLinks").classList.toggle("active");
+}
+
+document.querySelectorAll(".nav-links a").forEach(link=>{
+ link.addEventListener("click",()=>{
+  document.getElementById("navLinks").classList.remove("active");
+ });
+});
+
+// SCROLL ANIMATION
+const observer = new IntersectionObserver(entries=>{
+ entries.forEach(entry=>{
+  if(entry.isIntersecting){
+   entry.target.classList.add("visible");
+  }
+ });
+},{threshold:0.12});
+
+document.querySelectorAll(".reveal").forEach(el=>{
+ observer.observe(el);
+});
+
+// BACK TO TOP
+window.addEventListener("scroll",()=>{
+ document.getElementById("topBtn").style.display =
+ window.scrollY > 400 ? "block" : "none";
+});
+
+// CARBON FOOTPRINT EDUCATIONAL SCORE
+function calculateFootprint(){
+ const travel = Number(document.getElementById("travel").value);
+ const electricity = Number(document.getElementById("electricity").value);
+ const food = Number(document.getElementById("food").value);
+
+ const score = travel + electricity + food;
+ const result = document.getElementById("calcResult");
+
+ let message = "";
+
+ if(score <= 4){
+  message = "🌿 Your selected habits show a relatively lower-impact lifestyle. Keep it up!";
+ }else if(score <= 7){
+  message = "🌱 There is room to improve. Try greener transport and save electricity.";
+ }else{
+  message = "🌍 Consider making some changes. Reduce unnecessary travel, save energy and avoid food waste.";
+ }
+
+ result.style.display="block";
+ result.innerHTML="<h3>Your Lifestyle Score: "+score+" / 10</h3><p>"+message+"</p>";
+}
+
+// DAILY CHALLENGES
+const challenges=[
+ "Carry a reusable water bottle today. 💧",
+ "Switch off unnecessary lights. 💡",
+ "Avoid single-use plastic today. ♻️",
+ "Use public transport or walk for a short trip. 🚲",
+ "Save water while brushing your teeth. 🚿",
+ "Plant or take care of a green plant. 🌳",
+ "Avoid wasting food today. 🥗",
+ "Share one climate fact with a friend. 🌍"
+];
+
+function newChallenge(){
+ const random=Math.floor(Math.random()*challenges.length);
+ document.getElementById("challengeText").innerText=challenges[random];
+}
+
+// QUIZ
+const questions=[
+ {
+  q:"Which gas is a major contributor to human-caused global warming?",
+  options:["Oxygen","Carbon Dioxide","Helium","Nitrogen"],
+  answer:1,
+  explanation:"Carbon dioxide is a major greenhouse gas released by burning fossil fuels."
+ },
+ {
+  q:"Which energy source is renewable?",
+  options:["Coal","Petroleum","Solar Energy","Natural Gas"],
+  answer:2,
+  explanation:"Solar energy comes from sunlight and is renewable."
+ },
+ {
+  q:"What helps reduce carbon emissions?",
+  options:["Burning more coal","Deforestation","Using public transport","Wasting electricity"],
+  answer:2,
+  explanation:"Public transport can reduce emissions per passenger compared with individual car travel."
+ },
+ {
+  q:"What is deforestation?",
+  options:["Planting trees","Cutting down forests","Saving water","Recycling paper"],
+  answer:1,
+  explanation:"Deforestation is the removal of forests, often for agriculture or development."
+ },
+ {
+  q:"Which action helps protect the environment?",
+  options:["Wasting water","Burning plastic","Reducing waste","Leaving lights on"],
+  answer:2,
+  explanation:"Reducing waste helps conserve resources and limit pollution."
+ }
+];
+
+let currentQuestion=0;
+let score=0;
+let answered=false;
+
+function loadQuestion(){
+ answered=false;
+ const q=questions[currentQuestion];
+
+ document.getElementById("questionNumber").innerText=
+ "QUESTION "+(currentQuestion+1)+" OF "+questions.length;
+
+ document.getElementById("question").innerText=q.q;
+ document.getElementById("quizResult").innerText="";
+ document.getElementById("nextBtn").style.display="none";
+
+ const options=document.getElementById("options");
+ options.innerHTML="";
+
+ q.options.forEach((option,index)=>{
+  const button=document.createElement("button");
+  button.innerText=String.fromCharCode(65+index)+". "+option;
+
+  button.onclick=()=>selectAnswer(index,button);
+
+  options.appendChild(button);
+ });
+}
+
+function selectAnswer(index,button){
+ if(answered)return;
+
+ answered=true;
+
+ const q=questions[currentQuestion];
+ const buttons=document.querySelectorAll(".quiz-options button");
+
+ buttons.forEach((b,i)=>{
+  b.disabled=true;
+  if(i===q.answer)b.classList.add("correct");
+ });
+
+ if(index===q.answer){
+  score++;
+  document.getElementById("quizResult").innerText="🎉 Correct! "+q.explanation;
+ }else{
+  button.classList.add("wrong");
+  document.getElementById("quizResult").innerText="Not quite! "+q.explanation;
+ }
+
+ const next=document.getElementById("nextBtn");
+ next.style.display="inline-block";
+
+ next.innerText=currentQuestion===questions.length-1
+ ? "See My Result →"
+ : "Next Question →";
+}
+
+function nextQuestion(){
+ if(!answered)return;
+
+ if(currentQuestion===questions.length-1){
+  document.getElementById("question").innerText="Your Climate Awareness Result 🌍";
+  document.getElementById("questionNumber").innerText="QUIZ COMPLETED";
+  document.getElementById("options").innerHTML="";
+  document.getElementById("quizResult").innerHTML=
+  "<h2>"+score+" / "+questions.length+"</h2>"+
+  (score===5?"Excellent! You are a climate champion! 🌟":
+   score>=3?"Great effort! Keep learning and spreading awareness! 🌱":
+   "Good start! Keep exploring and learning about our planet! 💚");
+
+  document.getElementById("nextBtn").innerText="Try Again ↻";
+  document.getElementById("nextBtn").onclick=restartQuiz;
+  return;
+ }
+
+ currentQuestion++;
+ loadQuestion();
+}
+
+function restartQuiz(){
+ currentQuestion=0;
+ score=0;
+ document.getElementById("nextBtn").onclick=nextQuestion;
+ loadQuestion();
+}
+
+loadQuestion();
+
+</script>
+</body>
+</html>
